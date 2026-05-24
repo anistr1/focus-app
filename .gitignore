@@ -74,7 +74,6 @@ build/
 *.launch
 *.sublime-workspace
 *.sublime-project
-.vscode/
 *.code-workspace
 .history/
 
@@ -98,3 +97,4 @@ test-output.txt
 _bmad/
 _bmad-output/
 agents.json
+config.bat
